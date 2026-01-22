@@ -1,0 +1,47 @@
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+
+
+    <!-- Confetti -->
+    <div id="confettiContainer"></div>
+    
+    <!-- Balões -->
+    <div id="balloonContainer"></div>
+    
+    <div class="container">
+        <div class="header">
+            <i class="fas fa-birthday-cake birthday-icon"></i>
+            <h1>Feliz Aniversário, <span class="name-highlight" id="girlfriendName">Meu Amor</span>!</h1>
+            <p style="font-size: 1.3rem; color: #666;">Hoje é o seu dia especial e eu quero fazer dele inesquecível!</p>
+        </div>
+        
+        <div class="birthday-date">
+            <div class="date-label">Seu aniversário é</div>
+            <div class="date" id="birthdayDate">22 de Janeiro</div>
+        </div>
+        
+        <div class="photo-frame">
+            <!-- Substitua por uma foto dela ou de vocês dois -->
+            <img src="https://image2url.com/r2/default/images/1769037045927-b0d81cf0-5a25-47ae-8110-3263e9277584.jpg" alt="Foto especial">
+        </div>
+        
+        <div class="message-box">
+            <p>Meu amor, neste dia tão especial, quero te lembrar o quanto você é incrível e importante para mim. Você ilumina meus dias com seu sorriso, sua bondade e seu amor. Cada momento ao seu lado é um presente que eu guardo com carinho no meu coração.</p>
+            <p style="margin-top: 15px; font-weight: bold; text-align: right;">Feliz aniversário! Que este novo ano de vida seja repleto de conquistas, alegrias e sonhos realizados. Eu te amo mais do que palavras podem expressar! 💖</p>
+        </div>
+        
+        <button class="surprise-btn" id="surpriseBtn">
+            <i class="fas fa-gift"></i> Clique para uma surpresa especial!
+        </button>
+        
+        <div class="hidden-message" id="hiddenMessage">
+            <h3 style="background: linear-gradient(to right, #8A2BE2, #FF69B4); -webkit-background-clip: text; background-clip: text; color: transparent; margin-bottom: 15px;">Uma promessa para você:</h3>
+            <p style="font-size: 1.2rem;">Prometo fazer de cada dia ao seu lado especial, apoiar seus sonhos, celebrar suas conquistas e estar ao seu lado nos bons e maus momentos. Você é a pessoa mais incrível que já conheci e eu sou grato todos os dias por ter você na minha vida. Te amo infinitamente! 💕</p>
+            <p style="margin-top: 15px; font-style: italic; text-align: right; color: #8A2BE2;">- Para sempre Hebert</p>
+        </div>
+        
+        <footer>
+            <p>Feito com <span class="heart-icon"><i class="fas fa-heart"></i></span> especialmente para você no seu dia especial!</p>
+            <p style="margin-top: 10px; font-size: 0.9rem; color: #8A2BE2;">Que todos os seus desejos se realizem!</p>
+        </footer>
+    </div>

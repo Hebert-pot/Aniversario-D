@@ -1,0 +1,103 @@
+// Configurações personalizáveis
+        const girlfriendName = "Damilly"; // Substitua pelo nome dela
+        const birthdayDate = "22 de Janeiro"; // Substitua pela data de aniversário dela
+        
+        // Configurar nome e data
+        document.getElementById('girlfriendName').textContent = girlfriendName;
+        document.getElementById('birthdayDate').textContent = birthdayDate;
+        
+        // Criar confetti
+        function createConfetti() {
+            const confettiContainer = document.getElementById('confettiContainer');
+            const confettiCount = 120;
+            
+            for (let i = 0; i < confettiCount; i++) {
+                const confetti = document.createElement('div');
+                confetti.classList.add('confetti');
+                
+                // Posição aleatória
+                const leftPos = Math.random() * 100;
+                const delay = Math.random() * 5;
+                const duration = 3 + Math.random() * 7;
+                const size = 5 + Math.random() * 15;
+                
+                confetti.style.left = `${leftPos}%`;
+                confetti.style.animationDelay = `${delay}s`;
+                confetti.style.animationDuration = `${duration}s`;
+                confetti.style.width = `${size}px`;
+                confetti.style.height = `${size}px`;
+                
+                // Forma aleatória
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                
+                confettiContainer.appendChild(confetti);
+            }
+        }
+        
+        // Criar balões
+        function createBalloons() {
+            const balloonContainer = document.getElementById('balloonContainer');
+            const balloonCount = 10;
+            
+            for (let i = 0; i < balloonCount; i++) {
+                const balloon = document.createElement('div');
+                balloon.classList.add('balloon');
+                
+                // Posição aleatória
+                const leftPos = Math.random() * 100;
+                const delay = Math.random() * 5;
+                const duration = 5 + Math.random() * 10;
+                const size = 40 + Math.random() * 40;
+                
+                balloon.style.left = `${leftPos}%`;
+                balloon.style.animationDelay = `${delay}s`;
+                balloon.style.animationDuration = `${duration}s`;
+                balloon.style.width = `${size}px`;
+                balloon.style.height = `${size * 1.3}px`;
+                
+                balloonContainer.appendChild(balloon);
+            }
+        }
+        
+        // Botão de surpresa
+        const surpriseBtn = document.getElementById('surpriseBtn');
+        const hiddenMessage = document.getElementById('hiddenMessage');
+        
+        surpriseBtn.addEventListener('click', () => {
+            hiddenMessage.style.display = 'block';
+            surpriseBtn.innerHTML = '<i class="fas fa-heart"></i> Surpresa revelada! Te amo!';
+            surpriseBtn.style.background = 'linear-gradient(to right, #4B0082, #DB7093)';
+            
+            // Adicionar mais confetti
+            createConfetti();
+            
+            // Tocar efeito sonoro (se disponível)
+            const surpriseSound = new Audio('https://assets.codepen.io/1468070/party-horn.mp3');
+            surpriseSound.volume = 0.3;
+            surpriseSound.play().catch(e => console.log("Efeito sonoro não pôde ser reproduzido"));
+        });
+        
+        // Inicializar elementos visuais
+        createConfetti();
+        createBalloons();
+        
+        // Mensagem de aniversário no console
+        console.log(`%c🎉 FELIZ ANIVERSÁRIO, ${girlfriendName.toUpperCase()}! 🎉`, "color: #8A2BE2; font-size: 20px; font-weight: bold; text-shadow: 2px 2px 0px #FF69B4");
+        console.log(`%cQue este dia seja tão maravilhoso quanto você é!`, "color: #9370DB; font-size: 16px;");
+        
+        // Efeito de digitação no título
+        const title = document.getElementById('girlfriendName');
+        const originalName = girlfriendName;
+        title.textContent = '';
+        
+        let i = 0;
+        function typeWriter() {
+            if (i < originalName.length) {
+                title.textContent += originalName.charAt(i);
+                i++;
+                setTimeout(typeWriter, 150);
+            }
+        }
+        
+        // Iniciar efeito de digitação após um breve delay
+        setTimeout(typeWriter, 1000);
